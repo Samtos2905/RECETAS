@@ -1,0 +1,19 @@
+<p style="color: green"><%= notice %></p>
+
+<% if @recipe %>
+  <%= render @recipe %>
+<% else %>
+  <p>La receta no se encontró.</p>
+<% end %>
+
+<% if user_signed_in? %>
+  <div>
+    <%= link_to "Editar", edit_recipe_path(@recipe) %> |
+    <%= link_to "Retroceder", recipes_path %>
+    <%= button_to "Eliminar", @recipe, method: :delete %>
+  </div>
+<% else %>
+  <%= link_to "Retroceder", recipes_path %>
+<% end %>
+
+
