@@ -3,6 +3,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 ruby "3.2.7"
 
+
 gem 'devise'
 gem 'acts-as-taggable-on', '~> 9.0', '>= 9.0.1'
 gem 'ransack'
